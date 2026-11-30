@@ -30,7 +30,7 @@ Overall score: **5.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 2/19 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 2/20 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,628 · **Forks**: 1,262 · **Open issues**: 1,784 · **Contributors**: 495
+- **Stars**: 17,630 · **Forks**: 1,265 · **Open issues**: 1,784 · **Contributors**: 495
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1097 · **Open PRs**: 16 · **Closed issues**: 1593 · **Open issues**: 191 · **Commits**: 2626
+- **Releases**: 60 · **Merged PRs**: 1097 · **Open PRs**: 15 · **Closed issues**: 1593 · **Open issues**: 191 · **Commits**: 2626
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 4 | 3 | 2 | 2 |
-| last60d | 2026-09-30 | 0 | 9 | 6 | 10 | 7 | 9 |
-| 90d | 2026-08-31 | 2 | 16 | 7 | 17 | 15 | 24 |
-| last180d | 2026-06-02 | 7 | 58 | 8 | 45 | 26 | 143 |
-| 360d | 2025-12-04 | 9 | 105 | 13 | 93 | 39 | 235 |
-| last720d | 2024-12-09 | 11 | 212 | 14 | 176 | 67 | 387 |
+| 30d | 2026-10-31 | 0 | 4 | 3 | 2 | 2 | 2 |
+| last60d | 2026-10-01 | 0 | 9 | 5 | 8 | 7 | 9 |
+| 90d | 2026-09-01 | 2 | 16 | 6 | 17 | 15 | 24 |
+| last180d | 2026-06-03 | 7 | 58 | 7 | 45 | 26 | 143 |
+| 360d | 2025-12-05 | 9 | 105 | 12 | 93 | 39 | 235 |
+| last720d | 2024-12-10 | 11 | 211 | 13 | 175 | 66 | 387 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for zola lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:40:42Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:39:22Z._

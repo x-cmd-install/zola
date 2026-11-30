@@ -30,7 +30,7 @@ x install zola
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 2/19 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 2/20 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
 
@@ -48,22 +48,22 @@ x install zola
 
 ## 流行度
 
-- **Star**: 17,628 · **Fork**: 1,262 · **开放 issue**: 1,784 · **贡献者**: 495
+- **Star**: 17,630 · **Fork**: 1,265 · **开放 issue**: 1,784 · **贡献者**: 495
 
 ## 累计统计
 
-- **发布数**: 60 · **已合并 PR**: 1097 · **开放 PR**: 16 · **已关闭 issue**: 1593 · **开放 issue**: 191 · **提交数**: 2626
+- **发布数**: 60 · **已合并 PR**: 1097 · **开放 PR**: 15 · **已关闭 issue**: 1593 · **开放 issue**: 191 · **提交数**: 2626
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 4 | 4 | 3 | 2 | 2 |
-| last60d | 2026-09-30 | 0 | 9 | 6 | 10 | 7 | 9 |
-| 90d | 2026-08-31 | 2 | 16 | 7 | 17 | 15 | 24 |
-| last180d | 2026-06-02 | 7 | 58 | 8 | 45 | 26 | 143 |
-| 360d | 2025-12-04 | 9 | 105 | 13 | 93 | 39 | 235 |
-| last720d | 2024-12-09 | 11 | 212 | 14 | 176 | 67 | 387 |
+| 30d | 2026-10-31 | 0 | 4 | 3 | 2 | 2 | 2 |
+| last60d | 2026-10-01 | 0 | 9 | 5 | 8 | 7 | 9 |
+| 90d | 2026-09-01 | 2 | 16 | 6 | 17 | 15 | 24 |
+| last180d | 2026-06-03 | 7 | 58 | 7 | 45 | 26 | 143 |
+| 360d | 2025-12-05 | 9 | 105 | 12 | 93 | 39 | 235 |
+| last720d | 2024-12-10 | 11 | 211 | 13 | 175 | 66 | 387 |
 
 ## Release 资产
 
@@ -87,4 +87,4 @@ zola 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:40:42Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T09:39:23Z._
