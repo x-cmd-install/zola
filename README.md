@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.23.6` (2026-09-12)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-02
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 17,630 · **Forks**: 1,267 · **Open issues**: 1,784 · **Contributors**: 495
+- **Stars**: 17,636 · **Forks**: 1,269 · **Open issues**: 1,784 · **Contributors**: 496
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1097 · **Open PRs**: 15 · **Closed issues**: 1593 · **Open issues**: 191 · **Commits**: 2626
+- **Releases**: 60 · **Merged PRs**: 1098 · **Open PRs**: 14 · **Closed issues**: 1594 · **Open issues**: 190 · **Commits**: 2627
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 4 | 3 | 2 | 2 | 2 |
-| last60d | 2026-10-02 | 0 | 9 | 5 | 7 | 6 | 9 |
-| 90d | 2026-09-02 | 2 | 15 | 6 | 17 | 14 | 24 |
-| last180d | 2026-06-04 | 7 | 58 | 7 | 45 | 26 | 143 |
-| 360d | 2025-12-06 | 9 | 105 | 12 | 93 | 39 | 235 |
-| last720d | 2024-12-11 | 11 | 211 | 13 | 175 | 66 | 385 |
+| 30d | 2026-11-02 | 0 | 4 | 1 | 3 | 1 | 3 |
+| last60d | 2026-10-03 | 0 | 10 | 4 | 8 | 5 | 10 |
+| 90d | 2026-09-03 | 2 | 16 | 5 | 18 | 13 | 25 |
+| last180d | 2026-06-05 | 7 | 59 | 6 | 46 | 25 | 144 |
+| 360d | 2025-12-07 | 9 | 105 | 11 | 94 | 38 | 236 |
+| last720d | 2024-12-12 | 11 | 212 | 12 | 176 | 65 | 386 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for zola lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:40:40Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:28:23Z._
