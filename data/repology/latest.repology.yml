@@ -1,3 +1,14 @@
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: zola
+  binname: zola
+  visiblename: zola
+  version: 0.23.6
+  origversion: 0.23.6-1
+  status: newest
+  summary: An opinionated static site generator
+  licenses:
+    - MIT
 - repo: chocolatey
   binname: zola
   visiblename: Zola
@@ -14,39 +25,19 @@
   summary: A fast static site generator
   licenses:
     - MIT
-- repo: chimera
-  subrepo: user
+- repo: alpine_3_19
+  subrepo: community
   srcname: zola
-  binname: zola-zshcomp
-  visiblename: zola-zshcomp
-  version: 0.23.6
-  origversion: 0.23.6-r0
-  status: newest
-  summary: Static site generator (zsh completions)
-  licenses:
-    - MIT
-- repo: liguros_stable
-  srcname: www-apps/zola
-  visiblename: www-apps/zola
-  version: 0.20.0
-  origversion: null
+  binname: zola-bash-completion
+  visiblename: zola-bash-completion
+  version: 0.17.2
+  origversion: 0.17.2-r3
   status: outdated
-  summary: A fast static site generator with everything built-in
+  summary: Bash completions for zola
   maintainers:
-    - fallback-mnt-liguros@repology
+    - lucidiot@brainshit.fr
   licenses:
     - MIT
-    - Apache-2.0
-    - Apache-2.0-with-LLVM-exceptions
-    - BSD-2
-    - BSD
-    - CC0-1.0
-    - ISC
-    - MPL-2.0
-    - UoI-NCSA
-    - Unicode-3.0
-  categories:
-    - www-apps
 - repo: adelie_current
   subrepo: user
   srcname: zola
@@ -95,58 +86,6 @@
   summary: An opinionated static site generator
   licenses:
     - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: zola
-  binname: zola-fish-completion
-  visiblename: zola-fish-completion
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: Fish completions for zola
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: zola
-  binname: zola-zsh-completion
-  visiblename: zola-zsh-completion
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: Zsh completions for zola
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: zola
-  binname: zola-bash-completion
-  visiblename: zola-bash-completion
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: Bash completions for zola
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_17
-  subrepo: community
-  srcname: zola
-  binname: zola
-  visiblename: zola
-  version: 0.16.1
-  origversion: 0.16.1-r0
-  status: outdated
-  summary: Opionated static site generator
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
 - repo: alpine_3_18
   subrepo: community
   srcname: zola
@@ -208,19 +147,6 @@
   origversion: 0.17.2-r3
   status: outdated
   summary: Opionated static site generator
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_19
-  subrepo: community
-  srcname: zola
-  binname: zola-bash-completion
-  visiblename: zola-bash-completion
-  version: 0.17.2
-  origversion: 0.17.2-r3
-  status: outdated
-  summary: Bash completions for zola
   maintainers:
     - lucidiot@brainshit.fr
   licenses:
@@ -349,110 +275,6 @@
   visiblename: zola-zsh-completion
   version: 0.19.2
   origversion: 0.19.2-r0
-  status: outdated
-  summary: Zsh completions for zola
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zola
-  binname: zola
-  visiblename: zola
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: outdated
-  summary: Opionated static site generator
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zola
-  binname: zola-bash-completion
-  visiblename: zola-bash-completion
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: outdated
-  summary: Bash completions for zola
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zola
-  binname: zola-fish-completion
-  visiblename: zola-fish-completion
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: outdated
-  summary: Fish completions for zola
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_22
-  subrepo: community
-  srcname: zola
-  binname: zola-zsh-completion
-  visiblename: zola-zsh-completion
-  version: 0.20.0
-  origversion: 0.20.0-r0
-  status: outdated
-  summary: Zsh completions for zola
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: zola
-  binname: zola
-  visiblename: zola
-  version: 0.21.0
-  origversion: 0.21.0-r0
-  status: outdated
-  summary: Opionated static site generator
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: zola
-  binname: zola-bash-completion
-  visiblename: zola-bash-completion
-  version: 0.21.0
-  origversion: 0.21.0-r0
-  status: outdated
-  summary: Bash completions for zola
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: zola
-  binname: zola-fish-completion
-  visiblename: zola-fish-completion
-  version: 0.21.0
-  origversion: 0.21.0-r0
-  status: outdated
-  summary: Fish completions for zola
-  maintainers:
-    - lucidiot@brainshit.fr
-  licenses:
-    - MIT
-- repo: alpine_3_23
-  subrepo: community
-  srcname: zola
-  binname: zola-zsh-completion
-  visiblename: zola-zsh-completion
-  version: 0.21.0
-  origversion: 0.21.0-r0
   status: outdated
   summary: Zsh completions for zola
   maintainers:
@@ -462,12 +284,116 @@
 - repo: chimera
   subrepo: user
   srcname: zola
-  binname: zola
-  visiblename: zola
+  binname: zola-fishcomp
+  visiblename: zola-fishcomp
   version: 0.23.6
   origversion: 0.23.6-r0
   status: newest
-  summary: Static site generator
+  summary: Static site generator (fish completions)
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zola
+  binname: zola
+  visiblename: zola
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: outdated
+  summary: Opionated static site generator
+  maintainers:
+    - lucidiot@brainshit.fr
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zola
+  binname: zola-bash-completion
+  visiblename: zola-bash-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: outdated
+  summary: Bash completions for zola
+  maintainers:
+    - lucidiot@brainshit.fr
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zola
+  binname: zola-fish-completion
+  visiblename: zola-fish-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: outdated
+  summary: Fish completions for zola
+  maintainers:
+    - lucidiot@brainshit.fr
+  licenses:
+    - MIT
+- repo: alpine_3_22
+  subrepo: community
+  srcname: zola
+  binname: zola-zsh-completion
+  visiblename: zola-zsh-completion
+  version: 0.20.0
+  origversion: 0.20.0-r0
+  status: outdated
+  summary: Zsh completions for zola
+  maintainers:
+    - lucidiot@brainshit.fr
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: zola
+  binname: zola
+  visiblename: zola
+  version: 0.21.0
+  origversion: 0.21.0-r0
+  status: outdated
+  summary: Opionated static site generator
+  maintainers:
+    - lucidiot@brainshit.fr
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: zola
+  binname: zola-bash-completion
+  visiblename: zola-bash-completion
+  version: 0.21.0
+  origversion: 0.21.0-r0
+  status: outdated
+  summary: Bash completions for zola
+  maintainers:
+    - lucidiot@brainshit.fr
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: zola
+  binname: zola-fish-completion
+  visiblename: zola-fish-completion
+  version: 0.21.0
+  origversion: 0.21.0-r0
+  status: outdated
+  summary: Fish completions for zola
+  maintainers:
+    - lucidiot@brainshit.fr
+  licenses:
+    - MIT
+- repo: alpine_3_23
+  subrepo: community
+  srcname: zola
+  binname: zola-zsh-completion
+  visiblename: zola-zsh-completion
+  version: 0.21.0
+  origversion: 0.21.0-r0
+  status: outdated
+  summary: Zsh completions for zola
+  maintainers:
+    - lucidiot@brainshit.fr
   licenses:
     - MIT
 - repo: alpine_3_24
@@ -494,6 +420,17 @@
   summary: Bash completions for zola
   maintainers:
     - lucidiot@brainshit.fr
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: zola
+  binname: zola-zshcomp
+  visiblename: zola-zshcomp
+  version: 0.23.6
+  origversion: 0.23.6-r0
+  status: newest
+  summary: Static site generator (zsh completions)
   licenses:
     - MIT
 - repo: alpine_3_24
@@ -620,6 +557,17 @@
 - repo: chimera
   subrepo: user
   srcname: zola
+  binname: zola
+  visiblename: zola
+  version: 0.23.6
+  origversion: 0.23.6-r0
+  status: newest
+  summary: Static site generator
+  licenses:
+    - MIT
+- repo: chimera
+  subrepo: user
+  srcname: zola
   binname: zola-bashcomp
   visiblename: zola-bashcomp
   version: 0.23.6
@@ -637,17 +585,6 @@
   origversion: 0.23.6-r0
   status: newest
   summary: Static site generator (documentation)
-  licenses:
-    - MIT
-- repo: chimera
-  subrepo: user
-  srcname: zola
-  binname: zola-fishcomp
-  visiblename: zola-fishcomp
-  version: 0.23.6
-  origversion: 0.23.6-r0
-  status: newest
-  summary: Static site generator (fish completions)
   licenses:
     - MIT
 - repo: exherbo
@@ -690,19 +627,6 @@
 - repo: gentoo_ovl_guru
   srcname: www-apps/zola
   visiblename: www-apps/zola
-  version: 0.23.6
-  origversion: null
-  status: newest
-  summary: A fast static site generator with everything built-in
-  maintainers:
-    - zyx@envs.net
-  licenses:
-    - EUPL-1.2 MIT Apache-2.0 BSD-2 BSD CC0-1.0 CDLA-Permissive-2.0 EUPL-1.2 ISC MIT MPL-2.0 UoI-NCSA Unicode-3.0 ZLIB || ( Apache-2.0-with-LLVM-exceptions Boost-1.0 )
-  categories:
-    - www-apps
-- repo: gentoo_ovl_guru
-  srcname: www-apps/zola
-  visiblename: www-apps/zola
   version: 0.22.1
   origversion: 0.22.1-r5
   status: legacy
@@ -728,24 +652,33 @@
   origversion: null
   status: newest
   summary: Fast static site generator in a single binary with everything built-in
-- repo: liguros_develop
+- repo: liguros_stable
   srcname: www-apps/zola
   visiblename: www-apps/zola
-  version: 0.23.6
-  origversion: 0.23.6-r1
-  status: newest
+  version: 0.20.0
+  origversion: null
+  status: outdated
   summary: A fast static site generator with everything built-in
   maintainers:
-    - zyx@envs.net
+    - fallback-mnt-liguros@repology
   licenses:
-    - EUPL-1.2 MIT Apache-2.0 BSD-2 BSD CC0-1.0 CDLA-Permissive-2.0 EUPL-1.2 ISC MIT MPL-2.0 UoI-NCSA Unicode-3.0 ZLIB || ( Apache-2.0-with-LLVM-exceptions Boost-1.0 )
+    - MIT
+    - Apache-2.0
+    - Apache-2.0-with-LLVM-exceptions
+    - BSD-2
+    - BSD
+    - CC0-1.0
+    - ISC
+    - MPL-2.0
+    - UoI-NCSA
+    - Unicode-3.0
   categories:
     - www-apps
 - repo: liguros_develop
   srcname: www-apps/zola
   visiblename: www-apps/zola
   version: 0.23.6
-  origversion: null
+  origversion: 0.23.6-r1
   status: newest
   summary: A fast static site generator with everything built-in
   maintainers:
@@ -794,17 +727,6 @@
   licenses:
     - MIT
 - repo: manjaro_testing
-  subrepo: extra
-  srcname: zola
-  binname: zola
-  visiblename: zola
-  version: 0.23.6
-  origversion: 0.23.6-1
-  status: newest
-  summary: An opinionated static site generator
-  licenses:
-    - MIT
-- repo: manjaro_unstable
   subrepo: extra
   srcname: zola
   binname: zola
@@ -900,6 +822,19 @@
     - mail-maintainer@0x4a6f.dev
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: zola
+  visiblename: zola
+  version: 0.23.6
+  origversion: null
+  status: newest
+  summary: Fast static site generator with everything built-in
+  maintainers:
+    - daniel@dodsorf.as
+    - dywedir@gra.red
+    - mail-maintainer@0x4a6f.dev
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: zola
   visiblename: zola
@@ -956,17 +891,6 @@
     - MIT
   categories:
     - Unspecified
-- repo: parabola
-  subrepo: extra
-  srcname: zola
-  binname: zola
-  visiblename: zola
-  version: 0.23.6
-  origversion: 0.23.6-1
-  status: newest
-  summary: An opinionated static site generator
-  licenses:
-    - MIT
 - repo: pkgsrc_2026_2
   srcname: www/zola
   binname: zola
@@ -1323,12 +1247,12 @@
 - repo: void_x86_64
   subrepo: x86_64
   srcname: zola
-  binname: gutenberg
-  visiblename: gutenberg
+  binname: zola
+  visiblename: zola
   version: 0.23.6
   origversion: 0.23.6_1
   status: newest
-  summary: Transition package for Zola
+  summary: Fast opinionated static site generator
   maintainers:
     - void@placeviolette.net
   licenses:
@@ -1336,12 +1260,12 @@
 - repo: void_x86_64
   subrepo: x86_64
   srcname: zola
-  binname: zola
-  visiblename: zola
+  binname: gutenberg
+  visiblename: gutenberg
   version: 0.23.6
   origversion: 0.23.6_1
   status: newest
-  summary: Fast opinionated static site generator
+  summary: Transition package for Zola
   maintainers:
     - void@placeviolette.net
   licenses:
