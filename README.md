@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,671 · **Forks**: 1,281 · **Open issues**: 1,785 · **Contributors**: 496
+- **Stars**: 17,674 · **Forks**: 1,282 · **Open issues**: 1,786 · **Contributors**: 496
 
 ## Totals (cumulative)
 
-- **Releases**: 60 · **Merged PRs**: 1101 · **Open PRs**: 14 · **Closed issues**: 1594 · **Open issues**: 191 · **Commits**: 2628
+- **Releases**: 60 · **Merged PRs**: 1101 · **Open PRs**: 14 · **Closed issues**: 1594 · **Open issues**: 192 · **Commits**: 2628
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 6 | 0 | 0 | 1 | 3 |
-| last60d | 2026-10-18 | 0 | 11 | 2 | 6 | 3 | 8 |
-| 90d | 2026-09-18 | 0 | 16 | 4 | 13 | 12 | 13 |
-| last180d | 2026-06-20 | 7 | 61 | 6 | 45 | 25 | 141 |
-| 360d | 2025-12-22 | 9 | 101 | 10 | 92 | 38 | 226 |
-| last720d | 2024-12-27 | 11 | 209 | 12 | 171 | 66 | 384 |
+| 30d | 2026-11-18 | 0 | 6 | 0 | 0 | 2 | 3 |
+| last60d | 2026-10-19 | 0 | 10 | 2 | 6 | 4 | 8 |
+| 90d | 2026-09-19 | 0 | 16 | 4 | 13 | 13 | 13 |
+| last180d | 2026-06-21 | 7 | 61 | 6 | 45 | 26 | 141 |
+| 360d | 2025-12-23 | 9 | 101 | 10 | 92 | 39 | 226 |
+| last720d | 2024-12-28 | 11 | 209 | 12 | 171 | 67 | 384 |
 
 ## Release assets
 
@@ -78,19 +78,6 @@ Lowest-scoring checks:
 | [zola-v0.23.6-x86_64-unknown-linux-gnu.tar.gz](https://github.com/getzola/zola/releases/download/v0.23.6/zola-v0.23.6-x86_64-unknown-linux-gnu.tar.gz) | 15.7 MiB | `native/linux/x64/glibc` |
 | [zola-v0.23.6-x86_64-unknown-linux-musl.tar.gz](https://github.com/getzola/zola/releases/download/v0.23.6/zola-v0.23.6-x86_64-unknown-linux-musl.tar.gz) | 15.6 MiB | `native/linux/x64/musl` |
 
-## Distribution status
-
-Reported by **107** distros on [repology.org](https://repology.org/project/zola). **51** are ✅ on the latest upstream release, **53** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.23.6` | ✅ latest |
-| Homebrew | `0.23.6` | ✅ latest |
-| Nix unstable | `0.23.6` | ✅ latest |
-| Void | `0.23.6` | ✅ latest |
-| Alpine edge | `0.23.6` | ✅ latest |
-| openSUSE Tumbleweed | `0.23.6` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for zola lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `zola` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +87,4 @@ Install metadata for zola lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:14:03Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:23:51Z._
