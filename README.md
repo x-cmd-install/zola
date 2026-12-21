@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,687 · **Forks**: 1,283 · **Open issues**: 1,787 · **Contributors**: 496
+- **Stars**: 17,690 · **Forks**: 1,283 · **Open issues**: 1,787 · **Contributors**: 496
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 6 | 0 | 0 | 3 | 3 |
-| last60d | 2026-10-21 | 0 | 10 | 2 | 6 | 5 | 8 |
-| 90d | 2026-09-21 | 0 | 15 | 4 | 12 | 14 | 13 |
-| last180d | 2026-06-23 | 7 | 60 | 6 | 44 | 26 | 141 |
-| 360d | 2025-12-25 | 9 | 101 | 10 | 91 | 39 | 226 |
-| last720d | 2024-12-30 | 11 | 207 | 12 | 171 | 68 | 383 |
+| 30d | 2026-11-21 | 0 | 6 | 0 | 0 | 3 | 2 |
+| last60d | 2026-10-22 | 0 | 10 | 2 | 5 | 4 | 6 |
+| 90d | 2026-09-22 | 0 | 15 | 4 | 12 | 14 | 11 |
+| last180d | 2026-06-24 | 7 | 59 | 6 | 44 | 26 | 138 |
+| 360d | 2025-12-26 | 9 | 101 | 10 | 91 | 39 | 216 |
+| last720d | 2024-12-31 | 11 | 206 | 12 | 171 | 68 | 383 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for zola lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:01:40Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:41:12Z._
