@@ -48,7 +48,7 @@ x install zola
 
 ## 流行度
 
-- **Star**: 17,718 · **Fork**: 1,284 · **开放 issue**: 1,788 · **贡献者**: 496
+- **Star**: 17,724 · **Fork**: 1,285 · **开放 issue**: 1,788 · **贡献者**: 496
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install zola
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 4 | 1 | 0 | 4 | 2 |
-| last60d | 2026-10-28 | 0 | 8 | 3 | 4 | 5 | 6 |
-| 90d | 2026-09-28 | 0 | 14 | 5 | 11 | 10 | 11 |
-| last180d | 2026-06-30 | 7 | 58 | 7 | 44 | 27 | 138 |
-| 360d | 2026-01-01 | 9 | 98 | 11 | 89 | 40 | 216 |
-| last720d | 2025-01-06 | 11 | 204 | 13 | 169 | 67 | 383 |
+| 30d | 2026-11-28 | 0 | 4 | 1 | 0 | 4 | 1 |
+| last60d | 2026-10-29 | 0 | 8 | 3 | 4 | 5 | 4 |
+| 90d | 2026-09-29 | 0 | 13 | 5 | 11 | 10 | 11 |
+| last180d | 2026-07-01 | 7 | 58 | 7 | 44 | 27 | 133 |
+| 360d | 2026-01-02 | 9 | 98 | 11 | 89 | 40 | 213 |
+| last720d | 2025-01-07 | 11 | 204 | 13 | 169 | 67 | 383 |
 
 ## Release 资产
 
@@ -78,19 +78,6 @@ x install zola
 | [zola-v0.23.6-x86_64-unknown-linux-gnu.tar.gz](https://github.com/getzola/zola/releases/download/v0.23.6/zola-v0.23.6-x86_64-unknown-linux-gnu.tar.gz) | 15.7 MiB | `native/linux/x64/glibc` |
 | [zola-v0.23.6-x86_64-unknown-linux-musl.tar.gz](https://github.com/getzola/zola/releases/download/v0.23.6/zola-v0.23.6-x86_64-unknown-linux-musl.tar.gz) | 15.6 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/zola) 上共有 **108** 个发行版报告此项目。**51** 个 ✅ 已是最新上游版本，**53** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.23.6` | ✅ latest |
-| Homebrew | `0.23.6` | ✅ latest |
-| Nix unstable | `0.23.6` | ✅ latest |
-| Void | `0.23.6` | ✅ latest |
-| Alpine edge | `0.23.6` | ✅ latest |
-| openSUSE Tumbleweed | `0.23.6` | ✅ latest |
-
 ## 改进这些数据
 
 zola 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `zola` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +87,4 @@ zola 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T05:45:31Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T06:33:50Z._
