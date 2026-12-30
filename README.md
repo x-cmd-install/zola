@@ -30,7 +30,7 @@ Overall score: **5.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 2/20 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 3/20 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 - **Security-Policy** (0/10) — security policy file not detected
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 17,725 · **Forks**: 1,285 · **Open issues**: 1,788 · **Contributors**: 496
+- **Stars**: 17,729 · **Forks**: 1,285 · **Open issues**: 1,788 · **Contributors**: 496
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 4 | 2 | 0 | 4 | 1 |
-| last60d | 2026-10-30 | 0 | 8 | 4 | 4 | 5 | 4 |
-| 90d | 2026-09-30 | 0 | 13 | 6 | 11 | 10 | 11 |
-| last180d | 2026-07-02 | 7 | 58 | 8 | 44 | 27 | 133 |
-| 360d | 2026-01-03 | 9 | 98 | 12 | 89 | 39 | 213 |
-| last720d | 2025-01-08 | 11 | 204 | 14 | 169 | 67 | 383 |
+| 30d | 2026-11-30 | 0 | 4 | 2 | 0 | 4 | 1 |
+| last60d | 2026-10-31 | 0 | 8 | 4 | 3 | 5 | 4 |
+| 90d | 2026-10-01 | 0 | 13 | 6 | 9 | 10 | 11 |
+| last180d | 2026-07-03 | 7 | 57 | 8 | 44 | 27 | 133 |
+| 360d | 2026-01-04 | 9 | 98 | 12 | 89 | 39 | 213 |
+| last720d | 2025-01-09 | 11 | 204 | 14 | 169 | 67 | 383 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for zola lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:20:11Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:27:35Z._
